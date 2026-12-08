@@ -3,7 +3,7 @@ title: Publications
 summary: Academic publications by Dr Jamie Brian Smith including peer-reviewed articles, book chapters, and public philosophy.
 type: landing
 date: 2025-01-01
-lastmod: 2026-11-20
+lastmod: 2026-12-08
 keywords:
   - publications
   - peer reviewed articles
@@ -63,6 +63,9 @@ sections:
         21. **Smith, J. B.**, & Willis, E. (2020). Interpreting posthumanism with nurse work. *Journal of Posthuman Studies*, 4(1). https://doi.org/10.5325/jpoststud.4.1.0059 [Summary and citation](/publications/interpreting-posthumanism/)
 
         22. Buckup, R., **Smith, J. B.**, Stadler, G., & Buspavanich, P. (2026). Perceptions of homogeneity reproduction in health sciences academia. *PLOS ONE*, 21(10), e0345194. https://doi.org/10.1371/journal.pone.0345194 [Summary and citation](/publications/homogeneity-health-sciences-academia/)
+        23. **Smith, J. B.** (2026). Seriousness, and What to Do About It. *Nursing Philosophy*, 28(1), e70138. Editors’ note, published online 1 December 2026, January 2027 issue. [DOI](https://doi.org/10.1111/nup.70138) · [Summary and citation](/publications/seriousness-and-what-to-do-about-it/)
+        24. **Smith, J.**, Mossop, H., Walmsley, Z., et al. (2026). Randomised controlled trial of SHORT duration antibiotic thERapy for critically ill patients with sepsis (SHORTER trial): protocol for a mixed-methods process evaluation. *BMJ Open*, 16(11), e119173. [DOI](https://doi.org/10.1136/bmjopen-2026-119173) · [Abstract and citation](/publications/shorter-process-evaluation/)
+        25. Orr, R., **Smith, J.**, Oberstar, Š., McPhillips, H., & Colquhoun, G. (2026). Antibiotic prescribing: a qualitative evidence synthesis of non-medical prescribers' decision making. *Journal of Prescribing Practice*, 8(8), 338–353. [DOI](https://doi.org/10.12968/jprp.2026.0039) · [Summary and citation](/publications/antibiotic-prescribing-decisions/)
 
         ### Preprints and protocols
 

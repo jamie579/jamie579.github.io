@@ -3,7 +3,7 @@ title: Elsewhere
 summary: Institutional profiles, scholarly records, awards, fellowships, projects, interviews and public scholarship featuring Dr Jamie Brian Smith.
 type: landing
 date: 2026-07-28
-lastmod: 2026-11-20
+lastmod: 2026-12-08
 keywords:
   - Jamie B. Smith
   - institutional ethnographer
@@ -68,7 +68,8 @@ sections:
 
         ## Editorial roles
 
-        - **Editorial Board Member, *Nursing Philosophy***, recorded on my [Charité profile](https://gender.charite.de/en/metas/person/person/address_detail/msc_jamie_b_smith/).
+        - Editorial board member, *Nursing Inquiry*. [Wiley editorial board](https://onlinelibrary.wiley.com/page/journal/14401800/homepage/editorialboard.html).
+        - Guest editor of *Camp and the Politics of Seriousness in Nursing and Health Philosophy*, a *Nursing Philosophy* special collection. [Editors’ note](https://doi.org/10.1111/nup.70138).
         - [Nursing Inquiry 31(1), 2024: *Critical Posthumanism* special issue — co-guest editor](https://onlinelibrary.wiley.com/toc/14401800/2024/31/1)
         - [JoVE Methods Collection: Multidisciplinary Methodologies in Tackling Antimicrobial Resistance — guest editor](https://www.jove.com/methods-collections/4124/multidisciplinary-methodologies-in-tackling-antimicrobial-resistance-innovations-evaluations-and-impact)
 
