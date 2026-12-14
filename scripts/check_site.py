@@ -310,12 +310,10 @@ for file in root.rglob('*.html'):
 
 for file, page in pages.items():
     rel = file.relative_to(root).as_posix()
-    if rel in ('us/index.html', 'lom/index.html'):
-        if not page.noindex or not page.ignore_search:
-            errors.append(f'{rel}: lost noindex or on-site search exclusion')
-        continue
     if rel == '404.html':
         continue
+    if page.noindex or page.ignore_search:
+        errors.append(f'{rel}: public page excluded from search')
     if page.h1 != 1 or page.main != 1:
         errors.append(f'{rel}: expected one h1 and main, found {page.h1}/{page.main}')
     if page.duplicate_ids:
@@ -376,17 +374,25 @@ for file, page in pages.items():
     if rel in ('index.html', 'research/index.html', 'consultancy/index.html'):
         if '/selected-work/' not in page.links:
             errors.append(f'{rel}: missing descriptive route to Selected Work')
+    if '/tutoring/' not in page.links:
+        errors.append(f'{rel}: missing tutoring navigation link')
+    if rel == 'tutoring/index.html':
+        if not any(re.fullmatch(r'https://www\.superprof\.co\.uk/[a-z0-9-]+\.html', href)
+                   and not href.endswith('/dashboard.html') for href in page.links):
+            errors.append(f'{rel}: missing public Superprof listing')
     if page.citation_meta or (rel.startswith('publications/') and rel != 'publications/index.html'):
         publication_count += 1
         errors.extend(check_publication(page, rel, origin + route))
 
 urls = [item.text for item in ET.parse(root / 'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-for route in ('/', '/about/', '/research/', '/consultancy/', '/selected-work/', '/institutional-ethnography/', '/critical-posthumanism/', '/publications/'):
+for route in ('/', '/about/', '/research/', '/consultancy/', '/tutoring/', '/selected-work/', '/institutional-ethnography/', '/critical-posthumanism/', '/publications/'):
     if origin + route not in urls:
         errors.append(f'sitemap: missing {route}')
-for route in ('/us/', '/lom/'):
+for route in ('/us/', '/rodius/', '/lom/'):
+    if (root / route.strip('/')).exists():
+        errors.append(f'retired page still present: {route}')
     if origin + route in urls:
-        errors.append(f'sitemap: noindex legacy URL {route}')
+        errors.append(f'sitemap: retired URL {route}')
 
 # Pagefind 1.4 stores gzip JSON fragments after this format marker.
 search_urls = set()
@@ -403,4 +409,4 @@ if search_urls != expected_urls:
 if errors:
     print('\n'.join(errors))
     sys.exit(1)
-print(f'PASS: {len(pages)} HTML pages and {publication_count} scholarly records; metadata, JSON-LD, full bylines/abstracts, TL;DRs, headings, main/skip links, local links/assets, sitemap and {len(search_urls)} search routes; legacy noindex preserved.')
+print(f'PASS: {len(pages)} HTML pages and {publication_count} scholarly records; metadata, JSON-LD, full bylines/abstracts, TL;DRs, headings, main/skip links, local links/assets, sitemap and {len(search_urls)} search routes; tutoring linked and retired pages absent.')

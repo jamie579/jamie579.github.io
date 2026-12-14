@@ -6,7 +6,7 @@ Hugo source for [jamiebriansmith.com](https://jamiebriansmith.com/), using the e
 
 Edit `content/` for pages, `data/authors/` for identity and profile data, `config/_default/` for site settings, `layouts/_partials/` for template overrides, and `static/css/` for the custom styles. Artwork is in `assets/media/`.
 
-The HTML, CSS and JavaScript at the repository root are generated publishing output. `public/` is the normal local build output. Do not edit generated HTML in place. `static/us/` and `static/lom/` are standalone legacy pages with deliberate `noindex` metadata; retain those privacy preferences. Their Pagefind exclusions also keep them out of on-site search. `pagefind.yml` limits indexing to routed pages, excluding the standalone 404 page.
+The HTML, CSS and JavaScript at the repository root are generated publishing output. `public/` is the normal local build output. Do not edit generated HTML in place. Keep retired pages out of both `static/` and the generated root. The publishing workflow copies new files over the root and leaves older files in place. Build into a fresh directory when retiring a page and replace the generated Pagefind index as a unit. `pagefind.yml` limits indexing to routed pages, excluding the standalone 404 page.
 
 ## Local build and review
 
@@ -36,6 +36,7 @@ Both `build-and-publish.yml` and `deploy-pages.yml` react to source changes push
 - Home: short introduction and routes into the site.
 - About: biography, current roles and publishing-name variants.
 - Research: the research programme.
+- Tutoring covers individual online lessons and links to the public Superprof listing.
 - Selected work: evidenced contributions to collaborative research, evaluation and voluntary projects, linked from Home, Research and Consultancy.
 - Institutional ethnography: methodological lineage and Jamie’s nursing studies.
 - Critical posthumanism: an introductory resource and reading routes, distinct from the methods page.

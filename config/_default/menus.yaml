@@ -16,9 +16,12 @@ main:
   - name: Consultancy
     url: /consultancy/
     weight: 19
+  - name: Tutoring
+    url: /tutoring/
+    weight: 20
   - name: Publications
     url: /publications/
-    weight: 20
+    weight: 21
   - name: Elsewhere
     url: /elsewhere/
     weight: 25
@@ -27,9 +30,3 @@ main:
     weight: 30
     params:
       target: _blank
-  - name: Us
-    url: /us/
-    weight: 50
-  - name: Rodius
-    url: /rodius/
-    weight: 55

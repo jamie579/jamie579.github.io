@@ -1,7 +1,7 @@
 ---
 title: 'Dr Jamie Brian Smith — Nursing Research'
 date: 2026-02-01
-lastmod: 2026-11-02
+lastmod: 2026-12-14
 type: landing
 seo:
   title: 'Dr Jamie Brian Smith | Nursing Research'
@@ -34,6 +34,8 @@ sections:
       title: Work with me
       text: |
         I offer [evaluation and research consultancy](/consultancy/) and welcome collaborations, speaking invitations and workshops on nursing work, research methods and care.
+
+        I also offer [one-to-one online tutoring](/tutoring/) in nursing, research methods, applied machine learning and critical feminist philosophy.
 
         [Selected work: research, evaluation and community projects →](/selected-work/)
 
