@@ -32,7 +32,7 @@ Shared design system for the academic website. The source content and metadata r
 ## Existing pages
 
 - Homepage and About: new biography layout with the original author data.
-- Research, consultancy, publications, external profiles, research influence, institutional ethnography and portrait: shared Riso typography and reading layout.
+- Research, publications, external profiles, research influence, institutional ethnography and portrait: shared Riso typography and reading layout.
 - The separate `/lom/` and `/us/` static applications remain byte-for-byte unchanged.
 - Schema.org identity information, canonical URLs and existing search setup remain intact.
 

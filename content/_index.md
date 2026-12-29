@@ -1,7 +1,7 @@
 ---
 title: 'Dr Jamie Brian Smith — Nursing Research'
 date: 2026-02-01
-lastmod: 2026-12-14
+lastmod: 2026-12-29
 type: landing
 seo:
   title: 'Dr Jamie Brian Smith | Nursing Research'
@@ -29,17 +29,15 @@ sections:
     design:
       columns: '1'
   - block: markdown
-    id: work-with-me
+    id: academic-contact
     content:
-      title: Work with me
+      title: Research collaborations and contact
       text: |
-        I offer [evaluation and research consultancy](/consultancy/) and welcome collaborations, speaking invitations and workshops on nursing work, research methods and care.
-
-        I also offer [one-to-one online tutoring](/tutoring/) in nursing, research methods, applied machine learning and critical feminist philosophy.
+        I welcome correspondence about nursing work, research methods and the conditions of care.
 
         [Selected work: research, evaluation and community projects →](/selected-work/)
 
-        [Email me →](mailto:jamie@hornesmith.co.uk) · [Talks and public writing →](/elsewhere/)
+        [Email me →](mailto:jamie@hornesmith.co.uk) · [Talks and public writing →](/elsewhere/) · [How I handle enquiries](#privacy)
 
         For shared projects, creative work and events, visit [The Compost Collaborative](https://compostcollaborative.online/).
     design:

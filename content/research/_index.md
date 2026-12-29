@@ -3,7 +3,7 @@ title: Research
 summary: Institutional ethnography, critical posthumanism, workforce wellbeing and process evaluation in Dr Jamie Brian Smith’s nursing research.
 type: landing
 date: 2026-07-29
-lastmod: 2026-11-02
+lastmod: 2026-12-29
 design:
   spacing: '4rem'
 sections:
@@ -37,7 +37,7 @@ sections:
 
         I examine how interventions are understood, delivered and adapted in clinical settings. I work on process evaluation for the [SHORTER trial](https://www.shortertrial.com/our-team), a multicentre study of antibiotic duration in critical care.
 
-        My methods include qualitative research, surveys, observation, documentary analysis and evidence synthesis. I also offer [independent evaluation and research consultancy](/consultancy/).
+        My methods include qualitative research, surveys, observation, documentary analysis and evidence synthesis. I also co-authored the [qualitative DARTT evaluation](/publications/digital-antibiotic-review-toolkit/), which examined the feasibility and acceptability of a prototype antibiotic review toolkit.
 
         ## Healthcare technology and responsibility
 

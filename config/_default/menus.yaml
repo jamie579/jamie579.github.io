@@ -13,12 +13,6 @@ main:
   - name: Research
     url: /research/
     weight: 18
-  - name: Consultancy
-    url: /consultancy/
-    weight: 19
-  - name: Tutoring
-    url: /tutoring/
-    weight: 20
   - name: Publications
     url: /publications/
     weight: 21

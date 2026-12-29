@@ -303,7 +303,10 @@ publication_count = 0
 for file in root.rglob('*.html'):
     page = Page()
     try:
-        page.feed(file.read_text())
+        markup = file.read_text()
+        page.feed(markup)
+        if re.search(r'/(consultancy|tutoring)/|superprof[.]co[.]uk|independent freelancer|commission a small programme|student pass', markup, re.I):
+            errors.append(f'{file.relative_to(root)}: retired service content or link')
     except (ValueError, UnicodeError) as error:
         errors.append(f'{file.relative_to(root)}: invalid HTML/JSON-LD: {error}')
     pages[file] = page
@@ -371,24 +374,18 @@ for file, page in pages.items():
             errors.append(f'{rel}: profile also described as a collection')
     elif profiles:
         errors.append(f'{rel}: ProfilePage reserved for Home and About')
-    if rel in ('index.html', 'research/index.html', 'consultancy/index.html'):
+    if rel in ('index.html', 'research/index.html'):
         if '/selected-work/' not in page.links:
             errors.append(f'{rel}: missing descriptive route to Selected Work')
-    if '/tutoring/' not in page.links:
-        errors.append(f'{rel}: missing tutoring navigation link')
-    if rel == 'tutoring/index.html':
-        if not any(re.fullmatch(r'https://www\.superprof\.co\.uk/[a-z0-9-]+\.html', href)
-                   and not href.endswith('/dashboard.html') for href in page.links):
-            errors.append(f'{rel}: missing public Superprof listing')
     if page.citation_meta or (rel.startswith('publications/') and rel != 'publications/index.html'):
         publication_count += 1
         errors.extend(check_publication(page, rel, origin + route))
 
 urls = [item.text for item in ET.parse(root / 'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-for route in ('/', '/about/', '/research/', '/consultancy/', '/tutoring/', '/selected-work/', '/institutional-ethnography/', '/critical-posthumanism/', '/publications/'):
+for route in ('/', '/about/', '/research/', '/selected-work/', '/institutional-ethnography/', '/critical-posthumanism/', '/publications/'):
     if origin + route not in urls:
         errors.append(f'sitemap: missing {route}')
-for route in ('/us/', '/rodius/', '/lom/'):
+for route in ('/us/', '/rodius/', '/lom/', '/consultancy/', '/tutoring/'):
     if (root / route.strip('/')).exists():
         errors.append(f'retired page still present: {route}')
     if origin + route in urls:
@@ -400,6 +397,8 @@ for fragment in (root / 'pagefind' / 'fragment').glob('*.pf_fragment'):
     payload = gzip.decompress(fragment.read_bytes()).removeprefix(b'pagefind_dcd')
     record = json.loads(payload)
     search_urls.add(record['url'])
+    if re.search(r'superprof|independent freelancer|commission a small programme|student pass', record.get('content', ''), re.I):
+        errors.append('Pagefind: retired offer remains in the index')
     if 'ESC All Results Searching' in record.get('content', ''):
         errors.append(f'Pagefind: search modal indexed in {record["url"]}')
 expected_urls = {url.removeprefix(origin) for url in urls}
@@ -409,4 +408,4 @@ if search_urls != expected_urls:
 if errors:
     print('\n'.join(errors))
     sys.exit(1)
-print(f'PASS: {len(pages)} HTML pages and {publication_count} scholarly records; metadata, JSON-LD, full bylines/abstracts, TL;DRs, headings, main/skip links, local links/assets, sitemap and {len(search_urls)} search routes; tutoring linked and retired pages absent.')
+print(f'PASS: {len(pages)} HTML pages and {publication_count} scholarly records; metadata, JSON-LD, full bylines/abstracts, TL;DRs, headings, main/skip links, local links/assets, sitemap and {len(search_urls)} search routes; retired pages and offers absent.')

@@ -5,7 +5,7 @@ seo:
 summary: Selected research and evaluation work by Dr Jamie Brian Smith, covering prison alcohol support, critical care, nursing stress and nurse educator development.
 type: landing
 date: 2026-11-02
-lastmod: 2026-11-02
+lastmod: 2026-12-29
 design:
   spacing: '4rem'
 sections:
@@ -65,7 +65,7 @@ sections:
 
         [Festival and volunteer setting](https://sheffield.camra.org.uk/scbf/) · [Homebrew competition and brewing collaborators](https://sheffield.camra.org.uk/2026/10/steel-city-home-brew-competition/)
 
-        To discuss a research collaboration or commission a small programme or service evaluation, [explore my consultancy work](/consultancy/) or [email me about your project](mailto:jamie@hornesmith.co.uk?subject=Project%20enquiry).
+        [Email me about this research](mailto:jamie@hornesmith.co.uk) · [How I handle enquiries](#privacy)
     design:
       columns: '1'
 ---
