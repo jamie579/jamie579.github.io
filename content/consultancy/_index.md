@@ -70,11 +70,11 @@ sections:
 
         ## Discuss a project
 
-        Email me with a brief description of the project, the outputs you need, your timetable and an indicative budget.
+        Email me with a brief description of the project, the outputs you need, your timetable and an indicative budget. Please leave out names, patient records and identifiable research data. [How I handle enquiries](#privacy)
 
         **[Email Jamie about a project](mailto:jamie@hornesmith.co.uk?subject=Consultancy%20enquiry)**
 
-        Scope and fees are agreed for each project.
+        I work as an independent freelancer. We agree the scope and fees for each project.
     design:
       columns: '1'
 ---

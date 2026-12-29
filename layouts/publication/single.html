@@ -15,11 +15,11 @@
       </section>
       {{ end }}
       {{ with $paper.output_label }}<p class="riso-paper-kind">{{ . }}</p>{{ end }}
-      <p class="riso-paper-authors" aria-label="Authors">{{ range $index, $author := $paper.authors }}{{ if $index }}<span aria-hidden="true"> · </span>{{ end }}<span data-paper-author>{{ $author.display | default (printf "%s %s" $author.given $author.family) }}</span>{{ end }}</p>
+      <p class="riso-paper-authors"><span class="visually-hidden" data-pagefind-ignore>Authors. </span>{{ range $index, $author := $paper.authors }}{{ if $index }}<span aria-hidden="true"> · </span><span class="visually-hidden" data-pagefind-ignore>, </span>{{ end }}<span data-paper-author>{{ $author.display | default (printf "%s %s" $author.given $author.family) }}</span>{{ end }}</p>
       {{ with $paper.author_credit }}<p class="riso-paper-note">{{ . }}</p>{{ end }}
       <p class="riso-paper-journal"><cite>{{ $record.container }}</cite> · {{ $paper.year }}{{ with $paper.volume }} · {{ . }}{{ end }}{{ with $paper.issue }}({{ . }}){{ end }}{{ with $paper.pages }}, {{ . }}{{ end }}{{ with $paper.article_number }}, {{ . }}{{ end }}</p>
       {{ with $paper.version_note }}<p class="riso-paper-version-note">{{ .text }}{{ with .url }} <a href="{{ . | relURL }}">{{ $paper.version_note.label }}</a>{{ end }}</p>{{ end }}
-      <div class="riso-paper-actions" aria-label="Read the article">
+      <div class="riso-paper-actions" role="group" aria-label="Article and citation links">
         <a class="riso-button" href="{{ $record.doiURL }}">DOI / source ↗</a>
         {{ range first 1 $record.links }}<a class="riso-paper-access" href="{{ .url | safeURL }}">{{ .label }} ↗</a>{{ end }}
         {{ with $paper.pdf_url }}<a class="riso-paper-access" href="{{ . | safeURL }}">Read the PDF ↗</a>{{ end }}
